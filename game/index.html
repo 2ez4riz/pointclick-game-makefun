@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lighthouse Keeper's Last Night</title>
+<meta name="description" content="A one-scene point-and-click game: relight the lighthouse lamp before the ship reaches the rocks.">
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; padding: 0; background: #06121a; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { position: relative; }
+  canvas {
+    display: block;
+    width: min(100vw, calc(100vh * 1280 / 720));
+    height: min(100vh, calc(100vw * 720 / 1280));
+    background: #0a2530;
+    image-rendering: auto;
+  }
+</style>
+<script>window.G = window.G || {};</script>
+</head>
+<body>
+<noscript><p style="color:#f3e6c8;font-family:Georgia,serif;text-align:center">This game needs JavaScript to play.</p></noscript>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+</div>
+<script src="src/audio.js"></script>
+<script src="src/dialogue.js"></script>
+<script src="src/inventory.js"></script>
+<script src="src/puzzle.js"></script>
+<script src="src/hotspots.js"></script>
+<script src="src/scene.js"></script>
+<script src="src/keeper.js"></script>
+<script src="src/pip.js"></script>
+<script src="src/cursor.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/debug.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
